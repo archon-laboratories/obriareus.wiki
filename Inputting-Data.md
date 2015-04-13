@@ -1,4 +1,4 @@
-Currently, Obriareus accepts data though specifically formatted datasets. The parser is fairly particular about what data is inputted, so datasets must be structured in a specific way. Two [sample datasets](Inputting-Data#Sample-Datasets), each inputting the same data, are provided at the bottom of this page for your convenience.
+Currently, Obriareus accepts data though specifically formatted datasets. The parser is fairly particular about what data is inputted, so datasets must be structured in a specific way. Two [sample datasets](Inputting-Data#sample-datasets), each inputting the same data, are provided at the bottom of this page for your convenience.
 
 ##Placement
 
