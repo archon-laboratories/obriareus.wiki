@@ -27,11 +27,11 @@ Obriareus ships with eight algorithms for your convience:
 
 * **l-split:** l-split drops a proportion of the available arms. The drop fraction is given by a passed l-value.
                After each iteration, the drop fraction of the remaining arms is dropped, only the arms with the best
-               cost/reward ratio making it to the next iteration. Syntax: `com.samvbeckmann.obriareus.Lsplit, <lambda>`
+               cost/reward ratio making it to the next iteration. Syntax: `com.samvbeckmann.obriareus.LSplit, <lambda>`
 
 * **e-progressive:** A special version of the l-split algorithm, e-progressive has a well-defined exploration phase
                      determined by an epsilon passed to the algorithm. The l-value is generated such that the algorithm
-                     gets down to one arm at the end of the exploration phase. Syntax: `com.samvbeckmann.obriareus.Eprogressive, <epsilon>`
+                     gets down to one arm at the end of the exploration phase. Syntax: `com.samvbeckmann.obriareus.EProgressive, <epsilon>`
 
 * **SOAAv:** Survival of the Above Averge (SOAAv), successively narrows down the set of active arms by eliminating
              underperforming arms. But rather than eliminating a fixed number of arms after each pass, it eliminates
